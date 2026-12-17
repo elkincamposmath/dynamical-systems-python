@@ -13,7 +13,7 @@ This repository bridges rigorous mathematical theory in Dynamical Systems with n
 MSc Dissertation Summary: Hausdorff Dimension and Dynamical Spectra of Geometric Lorenz Attractors
 
 My Master's dissertation at the Universidade Federal do Rio de Janeiro (UFRJ) studied the Hausdorff measure of regular Cantor sets and geometric Lorenz attractors, building on the framework established by Carlos Gustavo Moreira, Maria José Pacifico, and Sergio Romaña (Hausdorff Dimension, Lagrange and Markov Dynamical Spectra for Geometric Lorenz Attractors, arXiv:1611.01174).
-• Core Mathematical Focus: Demonstrating that geometric Lorenz attractors possess a Hausdorff dimension strictly larger than two (\(\dim_H(\Lambda) > 2\)).
+• Core Mathematical Focus: Demonstrating that geometric Lorenz attractors possess a Hausdorff dimension strictly larger than two ($\dim_H(\Lambda) > 2$).
 • Dynamical Consequences: Applying this dimensional bound to prove that, for a large set of functions, the associated dynamical Lagrange and Markov spectra have non-empty interiors.
 • Keywords: Cantor Set, Geometric Lorenz Attractor, Hausdorff Dimension, Fractal Dimension, Dynamical Spectra.
 
